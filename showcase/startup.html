@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PLY Flow — Operations OS</title>
+  <meta name="description" content="PLY Flowは、部門をまたぐ業務とデータをつなぐオペレーションOS。from garageによるスタートアップサイト制作サンプル。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./base.css" />
+  <link rel="stylesheet" href="./startup.css" />
+  <script src="./vendor/rellax.min.js"></script>
+  <script type="module" src="./showcase.js"></script>
+  <script type="module" src="./startup.js"></script>
+</head>
+<body>
+  <a class="sample-back" href="../index.html#showcase">Top</a>
+
+  <header class="pf-header">
+    <a class="pf-logo" href="#top" aria-label="PLY Flow トップ"><i></i><b>PLY</b><span>Flow</span></a>
+    <nav aria-label="メインナビゲーション">
+      <a href="#product">プロダクト</a><a href="#cases">導入事例</a><a href="#pricing">料金</a><a href="#company">会社情報</a>
+    </nav>
+    <div><a href="#pricing">料金を見る</a><a class="pf-button pf-button--small" href="#contact">デモを予約する</a></div>
+  </header>
+
+  <main>
+    <section id="top" class="pf-hero">
+      <figure class="pf-hero__photo rellax" data-rellax-speed="-2" data-rellax-mobile-speed="0">
+        <img src="./assets/generated/startup-team.jpg" alt="" fetchpriority="high" />
+      </figure>
+      <div class="pf-stage">
+        <div class="pf-intro">
+          <p class="pf-pill"><i></i> Workflow automation</p>
+          <h1>誰の、何待ちか。<br /><em>ひと目で</em>わかる。</h1>
+          <p>案件ごとに、担当者と承認状況をひとつの画面に。<br />PLY Flowは、いつものツールをつなぎ、次の人への依頼まで自動で届けます。</p>
+          <div><a class="pf-button" href="#product">承認フローを試す <span>↓</span></a><a class="pf-text-link" href="#contact">30分のデモを予約 →</a></div>
+        </div>
+
+        <div class="pf-overview">
+          <div class="pf-window">
+            <header>
+              <div class="pf-logo"><i></i><b>PLY</b></div>
+              <span>導入プロジェクト</span><small>操作デモ</small>
+            </header>
+            <div class="pf-summary">
+              <div class="pf-ring" aria-hidden="true"></div>
+              <div><p>顧客オンボーディング</p><strong data-count></strong> 件の案件</div>
+              <dl>
+                <div><dt>承認待ち</dt><dd data-wait></dd></div>
+                <div><dt>通知済み</dt><dd data-sent></dd></div>
+              </dl>
+            </div>
+            <div class="pf-tablehead"><span>案件を選択 ↓</span><span>受注</span><span>法務</span><span>経理</span><span>通知</span></div>
+            <div class="pf-accounts" role="group" aria-label="案件を選択"></div>
+            <div class="pf-key"><span>完了</span><span>承認待ち</span><span>未着手</span></div>
+          </div>
+          <a class="pf-brief" href="#product">
+            <span class="pf-alert" aria-hidden="true"></span>
+            <span><small></small><b></b></span>
+            <strong>案件を開く <span>↘</span></strong>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="product" class="pf-product">
+      <div class="pf-lab">
+        <header>
+          <div><p class="pf-eyebrow">Interactive demo　/　操作デモ</p>
+          <h2>承認がそろうと、<br>次の人に届く。</h2></div>
+          <p>法務と経理が並行して確認し、両方が承認すると、PLYが顧客担当にSlackで通知します。<br>「要承認」の工程を選んで、試してみてください。</p>
+        </header>
+        <div class="pf-console">
+          <div class="pf-toolbar">
+            <label><span>案件</span><select aria-label="案件の切り替え"></select></label>
+            <div class="pf-completion"><progress aria-label="完了した工程" max="4"></progress><span></span></div>
+            <button type="button" class="pf-reset">↺ リセット</button>
+          </div>
+          <div class="pf-workspace">
+            <div class="pf-map">
+              <svg class="pf-links" aria-hidden="true"><defs><marker id="port" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="5" refY="5"><circle cx="5" cy="5" r="4" fill="#d0e9da" stroke="#102d23"/></marker></defs>
+                <path/><path/><path/><path/></svg>
+              <div class="pf-task" data-task="source">
+                <span class="pf-app"><i class="pf-cloud" aria-hidden="true">☁</i>Salesforce</span>
+                <b>受注を登録</b><small></small><strong>登録済み</strong>
+              </div>
+              <button type="button" aria-controls="review-details" class="pf-task" data-task="legal">
+                <span class="pf-app"><i class="pf-doc" aria-hidden="true"></i>Google Docs</span>
+                <b>契約書の確認</b><small>法務 ・ 青木</small><strong></strong>
+              </button>
+              <button type="button" aria-controls="review-details" class="pf-task" data-task="finance">
+                <span class="pf-app"><i class="pf-sheet" aria-hidden="true"></i>Google Sheets</span>
+                <b>金額の照合</b><small>経理 ・ 佐藤</small><strong></strong>
+              </button>
+              <div class="pf-task" data-task="target">
+                <span class="pf-app"><i class="pf-chat" aria-hidden="true"></i>Slack</span>
+                <b>顧客担当に通知</b><small># 導入サポート</small><strong></strong>
+              </div>
+            </div>
+            <div class="pf-inspector" id="review-details">
+              <div aria-live="polite" aria-atomic="true" class="pf-details"></div>
+              <button type="button" class="pf-approve"></button>
+            </div>
+          </div>
+        </div>
+        <p class="pf-demo-note">架空の案件を使ったデモです。実際の承認や外部への送信は行いません。</p>
+      </div>
+    </section>
+
+    <section id="cases" class="pf-outcomes">
+      <header><p class="pf-eyebrow">Fits your stack</p><h2>今あるツールの間を、<br />PLYがつなぐ。</h2><p>受注の登録を合図に、法務と経理へ同時に依頼。両方の承認がそろうと、顧客担当に通知します。</p></header>
+      <div class="pf-example">
+        <header>
+          <div><span class="pf-eyebrow">Workflow　/　01</span><h3>受注から初回ミーティングまで</h3></div>
+          <button class="pf-run" type="button" aria-controls="route">▶　連携を再生</button>
+        </header>
+        <div class="pf-route" id="route">
+          <div class="pf-event">
+            <div class="pf-app"><i class="pf-cloud" aria-hidden="true">☁</i>Salesforce</div>
+            <p>営業が受注を登録</p>
+            <dl><dt>案件</dt><dd>FG-024</dd><dt>プラン</dt><dd>Scale</dd></dl>
+          </div>
+          <i class="pf-wire" aria-hidden="true"></i>
+          <div class="pf-event pf-hub">
+            <div class="pf-logo"><i></i><b>PLY</b><span>Flow</span></div>
+            <p>担当者を自動で割り当て</p>
+            <small>案件番号・顧客名・金額を<br>各ツールに転記</small>
+          </div>
+          <i class="pf-wire fork" aria-hidden="true"></i>
+          <div class="pf-pair">
+            <div class="pf-event">
+              <div class="pf-app"><i class="pf-doc" aria-hidden="true"></i>Google Docs</div>
+              <p>法務が契約書を確認</p>
+              <small>契約書_FG-024　<span>✓ 承認</span></small>
+            </div>
+            <div class="pf-event">
+              <div class="pf-app"><i class="pf-sheet" aria-hidden="true"></i>Google Sheets</div>
+              <p>経理が金額を照合</p>
+              <small>売上台帳_FG-024　<span>✓ 承認</span></small>
+            </div>
+          </div>
+          <i class="pf-wire join" aria-hidden="true"></i>
+          <div class="pf-event">
+            <div class="pf-app"><i class="pf-chat" aria-hidden="true"></i>Slack</div>
+            <p>顧客担当に通知</p>
+            <small># 導入サポート<br>FG-024 の確認が完了。<br>初回日程を調整できます。</small>
+          </div>
+        </div>
+        <p class="pf-playback" role="status">法務と経理の確認を並行して進め、片方の完了を待つ時間を減らします。</p>
+      </div>
+      <article class="pf-result">
+        <div>
+          <p class="pf-eyebrow">Impact　/　導入効果の試算</p>
+          <h3>初回ミーティングまでの日数</h3>
+          <strong><span data-before>14</span><small>日</small> → <span data-after>7</span><small>日</small></strong>
+          <p>短縮できるのは、どの工程？<br>グラフを選ぶと内訳がわかります。</p>
+        </div>
+        <div class="pf-chart">
+          <p class="pf-units">工程ごとの所要日数（単位：日）</p>
+          <div class="pf-metric"><b>導入前</b><div></div></div>
+          <div class="pf-metric"><b>導入後</b><div></div></div>
+          <div class="pf-legend" role="group" aria-label="工程ごとの改善内容">
+            <button data-days="2,1">受注登録</button>
+            <button data-days="3,1">担当決定</button>
+            <button data-days="6,3">契約・金額確認</button>
+            <button data-days="3,2">日程調整</button>
+          </div>
+          <div class="pf-insight" aria-live="polite"></div>
+          <small>※ 架空のSaaS企業を想定した説明用の数値です。</small>
+        </div>
+      </article>
+    </section>
+
+    <section id="company" class="pf-company">
+      <article class="pf-founder-card reveal">
+        <p class="pf-eyebrow">Why PLY</p><h2>ソフトウェアは、<br />人の判断を奪うものではなく、<br /><em>判断に集中させるもの。</em></h2><p>PLYは、オペレーションの実行力をソフトウェアで底上げする会社です。</p>
+        <figure><img src="./assets/generated/startup-founder.jpg" alt="PLY共同創業者兼CEOの山崎梓" loading="lazy" /><figcaption><span>代表取締役 CEO</span><b>山崎 梓</b></figcaption></figure>
+      </article>
+      <article class="pf-trust-card reveal">
+        <dl><div><dt>会社名</dt><dd>株式会社PLY</dd></div><div><dt>設立</dt><dd>2022年4月</dd></div><div><dt>所在地</dt><dd>東京都渋谷区</dd></div><div><dt>資本金</dt><dd>7.2億円 / Series A</dd></div><div><dt>チーム</dt><dd>42名</dd></div><div><dt>導入社数</dt><dd>300社以上</dd></div></dl>
+        <div class="pf-certifications"><span>◉<b>SOC 2<br />Type II</b></span><span>⬡<b>ISO/IEC<br />27001</b></span><span>▣<b>暗号化<br />AES-256</b></span><span>◇<b>SSO / SCIM<br />対応</b></span></div>
+        <figure><img src="./assets/generated/startup-team-v2.jpg" alt="PLYの実装・伴走チーム" loading="lazy" /><figcaption>実装・伴走チーム / Product, CS, Engineering</figcaption></figure>
+      </article>
+      <aside class="pf-why-card reveal"><p>なぜ今、オペレーションOSなのか？</p><h3>AIや自動化が進むほど、人の判断と部門をまたぐ連携が競争力の差になります。</h3><p>PLYは、現場の「うまくいく流れ」を標準化し、組織の力に変えます。</p><div aria-hidden="true"><i></i><span></span><b></b></div></aside>
+    </section>
+
+    <section id="pricing" class="pf-pricing">
+      <p class="pf-eyebrow">Simple, scalable pricing</p><h2>チームから始めて、<br />全社へ育てる。</h2><div><article><span>Pilot</span><b>¥150,000<small>/ month</small></b><p>1業務フローから検証したいチームへ。</p><ul><li>5フロー / 30ユーザー</li><li>標準コネクタ</li><li>4週間の導入支援</li></ul></article><article class="is-featured"><span>Scale</span><b>Custom</b><p>複数部門の基幹業務を統合したい企業へ。</p><ul><li>無制限フロー</li><li>高度な権限・監査</li><li>専任CS / SLA</li></ul></article></div>
+    </section>
+
+    <section id="contact" class="pf-contact">
+      <div class="pf-contact__copy"><p class="pf-eyebrow">Ready to map your operations?</p><h2>仕事の流れを、<br />一緒に描きましょう。</h2><p>プロダクトデモ30分で、御社の課題に合わせた活用イメージをご案内します。</p></div>
+      <div class="pf-booking">
+        <div><p>デモを予約する（30分・オンライン）</p><h3>デモでわかること</h3><ul><li>御社の課題に合わせた活用イメージ</li><li>主要機能のデモンストレーション</li><li>導入までのステップとサポート体制</li></ul><dl><div><dt>所要時間</dt><dd>約30分</dd></div><div><dt>対応時間</dt><dd>平日 10:00–18:00</dd></div><div><dt>平均レスポンス</dt><dd>24時間以内</dd></div></dl></div>
+        <div class="pf-calendar" aria-label="デモ予約の空き日程例"><header><button type="button" aria-label="前の月">‹</button><b aria-live="polite"></b><button type="button" aria-label="次の月">›</button></header><div class="pf-calendar__week"><span>日</span><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span>土</span></div><div class="pf-calendar__days"></div><p role="status">候補日をお選びください</p><small>日程選択のサンプルです。予約は確定しません。</small></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pf-footer"><a class="pf-logo" href="#top"><i></i><b>PLY</b><span>Flow</span></a><div><p>お問い合わせ<br /><a href="mailto:hello@ply.example">hello@ply.example</a></p><p>本社<br />東京都渋谷区</p><p><a href="#product">プロダクト紹介</a><br /><a href="#cases">導入事例</a></p></div><small>Fictional concept website by from garage</small></footer>
+</body>
+</html>

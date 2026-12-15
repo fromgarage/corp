@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>muku — 肌は、静けさを記憶する。</title>
+  <meta name="description" content="日本の植物と肌計測から生まれた、3ステップのボタニカルスキンケア。架空ブランドmukuのD2Cサイト。from garage制作サンプル。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./base.css" />
+  <link rel="stylesheet" href="./skincare.css" />
+  <script src="./vendor/gsap.min.js"></script>
+  <script src="./vendor/ScrollTrigger.min.js"></script>
+  <script src="./vendor/rellax.min.js"></script>
+  <script type="module" src="./showcase.js"></script>
+  <script type="module" src="./skincare.js"></script>
+</head>
+<body>
+  <a class="sample-back" href="../index.html#showcase">Top</a>
+  <div class="m-progress" aria-hidden="true"><i></i></div>
+
+  <header class="m-header">
+    <a class="m-logo" href="#top">muku</a>
+    <nav aria-label="ブランドナビゲーション"><a href="#products">Products</a><a href="#atlas">Ingredients</a><a href="#ritual">Ritual</a><a href="#skinlog">Skin log</a><a href="#notes">Journal</a></nav>
+    <a class="m-bag" href="#buy" aria-haspopup="dialog">Bag <span>(0)</span></a>
+  </header>
+
+  <main id="top">
+    <section class="m-hero" data-parallax>
+      <figure class="m-hero__visual"><img src="./assets/generated/skincare-hero-v2.jpg" alt="水をまとったmukuのエッセンス、セラム、クリーム" fetchpriority="high" /></figure>
+      <p class="m-hero__word" aria-label="muku"><span>m</span><span>u</span><span>k</span><span>u</span></p>
+      <div class="m-hero__copy"><h1>肌は、<br />静けさを<br />記憶する。</h1><p>A quieter way to care.</p></div>
+      <dl class="m-hero__batch"><div><dt>Laboratory batch</dt><dd>MKU-0720-0514</dd></div><div><dt>Volume</dt><dd>120mL / 30mL / 50g</dd></div><div><dt>Origin</dt><dd>Made in Japan</dd></div></dl>
+      <p class="m-hero__note">Water / Botanical / Time<br />Formulated in Kiyosumi, Tokyo</p>
+      <a class="m-hero__scroll" href="#thesis">Scroll to formulation <span>↓</span></a>
+    </section>
+
+    <section id="thesis" class="m-thesis">
+      <div class="m-thesis__lead reveal"><p class="m-kicker">muku thesis / ver.1.0</p><h2>肌は、<br /><em>環境の記憶</em>で<br />ある。</h2></div>
+      <div class="m-thesis__body reveal"><p>季節、睡眠、湿度、食事。肌は日々の環境を受け取り、静かに揺らぎます。mukuが目指すのは、短期間で別の肌へ変えることではなく、肌が自分のリズムへ戻るための環境をつくることです。</p><p>日本の植物を必要な濃度で選び、香りや刺激を足さない。朝と夜、同じ3ステップを続けられることから処方を設計しました。</p></div>
+      <ol class="m-thesis__principles">
+        <li><span>01</span><b>環境優先</b><small>Environment first</small><p>肌だけでなく、湿度や生活リズムまで観察する。</p></li>
+        <li><span>02</span><b>最小処方</b><small>Minimal formulation</small><p>役割が重なる成分を減らし、必要量を明示する。</p></li>
+        <li><span>03</span><b>時間設計</b><small>Time aware</small><p>使った瞬間と、使い続けた先の両方を測る。</p></li>
+      </ol>
+      <p class="m-proofmark" aria-hidden="true">精簡</p>
+    </section>
+
+    <section id="products" class="m-products">
+      <header><div><p class="m-kicker">Daily ritual / Three formulas</p><h2>THE<br />DAILY<br />THREE.</h2></div><p>朝と夜、肌の状態を読みながら。水分を届け、油分で支え、うるおいを閉じ込める基礎の3ステップです。</p></header>
+      <div class="m-product-grid">
+        <article class="m-product m-product--essence reveal">
+          <figure><img src="./assets/generated/skincare-products-v2.jpg" alt="青いガラスのmuku Balancing Essence" loading="lazy" /></figure>
+          <div class="m-product__info"><span>01 / Prepare</span><h3>Balancing<br />Essence</h3><p>角層を水分で満たし、次に使う美容液が広がりやすい状態へ整える導入化粧水。</p><dl><div><dt>Key</dt><dd>よもぎ葉エキス / コメ発酵液</dd></div><div><dt>Feel</dt><dd>みずみずしい / べたつかない</dd></div><div><dt>How</dt><dd>朝夜 500円硬貨大</dd></div></dl><p class="m-price"><span>120 mL</span><strong>¥6,380</strong></p><button type="button">Add to bag <i>＋</i></button></div>
+        </article>
+        <article class="m-product m-product--serum reveal">
+          <figure><img src="./assets/generated/skincare-products-v2.jpg" alt="朱色のガラスのmuku Vitalizing Serum" loading="lazy" /></figure>
+          <div class="m-product__info"><span>02 / Support</span><h3>Vitalizing<br />Serum</h3><p>乾燥で揺らぎやすい肌を、薄く均一なうるおいの膜で包むオイルイン美容液。</p><dl><div><dt>Key</dt><dd>ナイアシンアミド4% / 椿種子油</dd></div><div><dt>Feel</dt><dd>なめらか / 油膜感を残さない</dd></div><div><dt>How</dt><dd>朝夜 2〜3滴</dd></div></dl><p class="m-price"><span>30 mL</span><strong>¥8,250</strong></p><button type="button">Add to bag <i>＋</i></button></div>
+        </article>
+        <article class="m-product m-product--cream reveal">
+          <figure><img src="./assets/generated/skincare-products-v2.jpg" alt="苔色のガラスのmuku Calming Cream" loading="lazy" /></figure>
+          <div class="m-product__info"><span>03 / Seal</span><h3>Calming<br />Cream</h3><p>肌の上でほどけ、翌朝まで水分を逃さない。重さを残さない保湿クリーム。</p><dl><div><dt>Key</dt><dd>セラミドNP・AP / スクワラン</dd></div><div><dt>Feel</dt><dd>密度がある / あと肌はさらり</dd></div><div><dt>How</dt><dd>朝夜 パール粒大</dd></div></dl><p class="m-price"><span>50 g</span><strong>¥7,480</strong></p><button type="button">Add to bag <i>＋</i></button></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="atlas" class="m-atlas">
+      <header><p class="m-kicker">Ingredient atlas / No.01</p><h2>MUGWORT</h2><p>ヨモギ / 蓬</p></header>
+      <figure class="m-atlas__photo rellax" data-rellax-speed="-1"><img src="./assets/generated/skincare-ingredient-v2.jpg" alt="和紙に記録されたよもぎ標本と抽出用の原料" loading="lazy" /><figcaption>Artemisia princeps Pamp. / Pressed 2026.05.14</figcaption></figure>
+      <div class="m-atlas__copy reveal"><h3>東吉野の畑から、<br />48時間後の一滴まで。</h3><p>奈良県東吉野村、標高400〜600m。農薬を使わず育てた葉を朝に摘み、当日中に低温乾燥します。水とBGだけでゆっくり抽出し、香りや色を足さずに整肌成分として配合します。</p><dl><div><dt>Origin</dt><dd>Higashiyoshino, Nara</dd></div><div><dt>Harvest</dt><dd>May—June / before 10:00</dd></div><div><dt>Lot no.</dt><dd>YGW-2605-14</dd></div><div><dt>Blend</dt><dd>Essence 2.0% / Serum 0.8%</dd></div></dl></div>
+      <div class="m-calendar"><p>Harvest calendar</p><div><span>JAN</span><span>FEB</span><span>MAR</span><span>APR</span><span class="is-on">MAY</span><span class="is-on">JUN</span><span>JUL</span><span>AUG</span><span>SEP</span><span>OCT</span><span>NOV</span><span>DEC</span></div></div>
+      <ol class="m-extraction"><li><span>01</span><b>Harvest</b><p>手摘みで収穫</p></li><li><span>02</span><b>Drying</b><p>陰干し・低温</p></li><li><span>03</span><b>Infusion</b><p>低温抽出 48h</p></li><li><span>04</span><b>Filtration</b><p>3段階ろ過</p></li><li><span>05</span><b>Bottling</b><p>処方へ配合</p></li></ol>
+    </section>
+
+    <section id="texture" class="m-texture">
+      <header><p class="m-kicker">Texture laboratory</p><h2>感触まで、<br />処方する。</h2><p>毎日触れるものだから、成分だけでなく、広がる速度、指止まり、なじんだあとの光まで測ります。</p></header>
+      <figure><img src="./assets/generated/skincare-textures-v2.jpg" alt="エッセンス、セラム、クリームの質感を比較したマクロ写真" loading="lazy" /></figure>
+      <div class="m-texture__labels"><article><span>Essence</span><b>水がほどける</b></article><article><span>Serum</span><b>膜がつながる</b></article><article><span>Cream</span><b>密度がほどける</b></article></div>
+      <div class="m-sensory reveal"><div><span>Slip / すべり</span><i style="--value:62%"></i><small>Light / Rich</small></div><div><span>Weight / 重さ</span><i style="--value:47%"></i><small>Light / Heavy</small></div><div><span>Finish / 仕上がり</span><i style="--value:38%"></i><small>Dewy / Matte</small></div><div><span>Absorption / なじみ</span><i style="--value:76%"></i><small>Slow / Fast</small></div></div>
+    </section>
+
+    <section id="skinlog" class="m-skinlog">
+      <header><p class="m-kicker">28 days / Skin log</p><h2>肌は静かに<br />応えていく。</h2><p>28日間の使用記録を想定したサンプルです。数値と写真は架空のもので、実際の試験結果ではありません。</p></header>
+      <div class="m-skinlog__visual"><figure><img class="is-day1" src="./assets/generated/skincare-skinlog-v2.jpg" alt="使用1日目の肌表面" loading="lazy" /><figcaption>Day 01 / Baseline</figcaption></figure><figure><img class="is-day14" src="./assets/generated/skincare-skinlog-v2.jpg" alt="使用14日目の肌表面" loading="lazy" /><figcaption>Day 14 / Midpoint</figcaption></figure><figure><img class="is-day28" src="./assets/generated/skincare-skinlog-v2.jpg" alt="使用28日目の肌表面" loading="lazy" /><figcaption>Day 28 / Finish</figcaption></figure></div>
+      <div class="m-metrics"><article><span>Hydration</span><b>+34%</b><p>使用直後の角層水分量</p></article><article><span>TEWL</span><b>−18%</b><p>使用28日後の水分蒸散量</p></article><article><span>Texture</span><b>+21%</b><p>「なめらかさ」の自己評価</p></article></div>
+      <aside><p>Test condition</p><ul><li>対象：20〜54歳 女性32名</li><li>使用：朝晩、28日間</li><li>環境：室温21±2℃ / 湿度50±5%</li><li>架空の試験条件*</li></ul><small>*すべての方に刺激が起きないということではありません。掲載数値・試験は架空ブランドの表現検証用データです。</small></aside>
+    </section>
+
+    <section id="ritual" class="m-ritual">
+      <div class="m-ritual__sticky">
+        <div class="m-ritual__track">
+          <header><p class="m-kicker">The ritual / In three steps</p><h2>朝と夜、<br />静けさを重ねる。</h2><p>肌との距離を縮める、3つの触れ方。</p><span>Drag by scrolling →</span></header>
+          <article class="m-ritual__step"><figure><img class="is-one" src="./assets/generated/skincare-ritual-v2.jpg" alt="エッセンスを手のひらへ出す" loading="lazy" /></figure><div><span>01</span><h3>滴たす</h3><b>Essence / 500円硬貨大</b><p>手のひらで温め、頬から額へ。こすらず、押すようになじませます。</p></div></article>
+          <article class="m-ritual__step"><figure><img class="is-two" src="./assets/generated/skincare-ritual-v2.jpg" alt="セラムを手のひらへ落とす" loading="lazy" /></figure><div><span>02</span><h3>巡らす</h3><b>Serum / 2〜3滴</b><p>乾燥する部分から薄く。指が止まる場所にだけ、もう一滴を重ねます。</p></div></article>
+          <article class="m-ritual__step"><figure><img class="is-three" src="./assets/generated/skincare-ritual-v2.jpg" alt="クリームを頬へなじませる" loading="lazy" /></figure><div><span>03</span><h3>包みこむ</h3><b>Cream / パール粒大</b><p>顔全体へ薄く広げ、最後に両手で包んで、肌の温度を確かめます。</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="notes" class="m-notes">
+      <header><p class="m-kicker">Field notes / 28-day diary</p><h2>お客様の、肌の記録。</h2><p>3人の朝と夜を描いた、架空のスキンケア日記です。</p></header>
+      <div><blockquote><p>朝のメイク前と、夜のスキンケアを3つに絞ったら、何を使うか迷う時間がなくなりました。頬の乾燥も気になりにくいです。</p><footer><span>age 29 / 混合肌</span><b>Day 28 / Tokyo</b></footer></blockquote><blockquote><p>重ねてもべたつかないので、肌がやわらかくなってきたのを落ち着いて観察できました。香りがないのも続けやすい理由です。</p><footer><span>age 41 / 乾燥肌</span><b>Day 27 / Kanagawa</b></footer></blockquote><blockquote><p>季節の変わり目でも、刺激を感じることなく使えました。肌が静かに整っていく感覚が心地よかったです。</p><footer><span>age 35 / 敏感肌</span><b>Day 28 / Osaka</b></footer></blockquote></div>
+      <small>※ 架空ブランドの表現検証用サンプルコメントです。</small>
+    </section>
+
+    <section id="buy" class="m-set">
+      <div class="m-set__intro"><p class="m-kicker">First ritual set</p><h2>はじめての、<br />muku。</h2><p>約14日間、朝と夜の3ステップを試せるミニサイズ。肌の記録カードと使い方のリーフレットを同梱します。</p><ul><li>送料無料</li><li>ギフト包装対応</li><li>30日間返品保証</li></ul></div>
+      <figure><img src="./assets/generated/skincare-set-v2.jpg" alt="mukuのファーストリチュアルセット" loading="lazy" /></figure>
+      <div class="m-set__buy"><p>First ritual set</p><h3>ファーストリチュアルセット</h3><strong>¥4,950 <small>税込</small></strong><dl><div><dt>Balancing Essence</dt><dd>20 mL</dd></div><div><dt>Vitalizing Serum</dt><dd>8 mL</dd></div><div><dt>Calming Cream</dt><dd>10 g</dd></div></dl><label><input type="radio" name="purchase" checked /> 1回のみ購入</label><label><input type="radio" name="purchase" /> 30日ごとの定期便 <em>10% off</em></label><button type="button">カートに入れる <span>→</span></button><small>定期便は次回発送日の7日前まで変更・休止・解約できます。</small></div>
+    </section>
+
+    <section class="m-faq">
+      <header><p class="m-kicker">Product FAQ</p><h2>選ぶ前に、<br />知っておきたいこと。</h2></header>
+      <div><details><summary>敏感肌でも使えますか？</summary><p>皮膚科医監修のパッチテストを実施していますが、すべての方に刺激が起こらないわけではありません。腕の内側などで少量からお試しください。</p></details><details><summary>香りはありますか？</summary><p>香料・精油は使用していません。原料由来のごくわずかな匂いを感じる場合がありますが、肌になじませると残りません。</p></details><details><summary>妊娠中・授乳中でも使用できますか？</summary><p>一般的な化粧品としてお使いいただけます。体調や肌状態が変化しやすい時期のため、ご心配な場合は医師へご相談ください。</p></details><details><summary>定期便はいつでも変更できますか？</summary><p>次回発送日の7日前まで、マイページから周期変更、スキップ、休止、解約が可能です。回数の制限はありません。</p></details><details><summary>注文から何日で届きますか？</summary><p>通常2〜4営業日以内に発送します。税込8,000円以上、またはFirst ritual setは送料無料です。</p></details></div>
+    </section>
+  </main>
+  <dialog class="m-cart" aria-label="ショッピングバッグ">
+    <form method="dialog"><h2>Bag</h2><button autofocus>閉じる ×</button></form>
+    <ul></ul><p aria-live="polite"></p>
+    <small>こちらは架空のショップです。実際の注文・決済は行われません。</small>
+  </dialog>
+
+  <footer class="m-footer"><a class="m-logo" href="#top">muku</a><p>Products / Ingredients / Journal / Shipping / Privacy</p><small>© muku. Fictional concept website by from garage.</small></footer>
+</body>
+</html>

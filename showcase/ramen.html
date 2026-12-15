@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>澄 — 地鶏と貝の淡麗中華そば</title>
+  <meta name="description" content="比内地鶏、三河湾の浅利、利尻昆布。澄んだ余韻を仕立てる中華そば澄の架空店舗サイト。from garage制作サンプル。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+JP:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./base.css" />
+  <link rel="stylesheet" href="./ramen.css" />
+  <script src="./vendor/rellax.min.js"></script>
+  <script type="module" src="./showcase.js"></script>
+  <script type="module" src="./ramen.js"></script>
+</head>
+<body>
+  <a class="sample-back" href="../index.html#showcase">Top</a>
+  <div class="s-progress" aria-hidden="true"><i></i></div>
+
+  <div class="s-shell">
+    <header class="s-header">
+      <a class="s-mark" href="#top" aria-label="澄 トップ"><b>澄</b><small>SUMI</small></a>
+      <nav aria-label="メインナビゲーション"><a href="#menu">お品書き</a><a href="#craft">仕込み</a><a href="#shop">店舗案内</a></nav>
+      <button type="button" aria-label="お品書きを見る"><span>MENU</span><i></i><i></i></button>
+    </header>
+
+    <main id="top">
+      <section class="s-hero">
+        <figure class="s-hero__visual rellax" data-rellax-speed="-2" data-rellax-mobile-speed="-.5">
+          <img src="./assets/generated/ramen-hero.jpg" alt="澄んだ琥珀色のスープの淡麗中華そば" fetchpriority="high" />
+        </figure>
+        <div class="s-hero__veil" aria-hidden="true"></div>
+        <div class="s-hero__title rellax" data-rellax-speed="1" data-rellax-mobile-speed=".2">
+          <p>一杯の、余韻。</p>
+          <h1><span>地鶏と貝の</span><span>淡麗中華そば</span></h1>
+        </div>
+        <aside class="s-live">
+          <span><i></i> 本日営業中</span><b>待ち<strong>3</strong>組</b><small>14:20 現在</small>
+        </aside>
+        <div class="s-hours"><span>昼 11:00—15:00 <small>L.O. 14:30</small></span><span>夜 18:00—21:00 <small>L.O. 20:30</small></span></div>
+        <a class="s-hero__scroll" href="#story"><span>SCROLL</span><i></i></a>
+      </section>
+
+      <section class="s-news" aria-label="お知らせ">
+        <p>季節のお知らせ</p><a href="#menu"><time>2026.07.01</time><span>夏季限定「青柚子と冷やし貝出汁」を始めます。</span><b>→</b></a>
+      </section>
+
+      <section id="story" class="s-story">
+        <header class="reveal"><p class="s-label">01 / Our broth</p><h2>足すのではなく、<br />澄ませていく。</h2><p>地鶏のうまみと、貝の余韻。雑味のない透明な一杯のために、火加減をこまめに調整しながら、ゆっくりと出汁を引きます。</p></header>
+        <figure class="s-story__broth rellax" data-rellax-speed="-1" data-rellax-mobile-speed="-.2"><img src="./assets/generated/ramen-broth-v2.jpg" alt="地鶏と貝から引いた透明な黄金色の出汁" loading="lazy" /><figcaption>澄んだ黄金色の出汁</figcaption></figure>
+
+        <div class="s-ingredients" aria-label="澄の五つの素材">
+          <article class="reveal"><figure><img class="is-chicken" src="./assets/generated/ramen-ingredients-v2.jpg" alt="秋田県産の比内地鶏" loading="lazy" /></figure><span>01</span><h3>比内地鶏</h3><p>秋田県産</p></article>
+          <article class="reveal"><figure><img class="is-clam" src="./assets/generated/ramen-ingredients-v2.jpg" alt="三河湾の浅利" loading="lazy" /></figure><span>02</span><h3>浅利</h3><p>愛知・三河湾</p></article>
+          <article class="reveal"><figure><img class="is-kombu" src="./assets/generated/ramen-ingredients-v2.jpg" alt="北海道産の利尻昆布" loading="lazy" /></figure><span>03</span><h3>利尻昆布</h3><p>北海道・利尻</p></article>
+          <article class="reveal"><figure><img class="is-yuzu" src="./assets/generated/ramen-ingredients-v2.jpg" alt="香りを添える青柚子" loading="lazy" /></figure><span>04</span><h3>青柚子</h3><p>徳島・木頭</p></article>
+          <article class="reveal"><figure><img class="is-noodle" src="./assets/generated/ramen-ingredients-v2.jpg" alt="春よ恋で打つ細麺" loading="lazy" /></figure><span>05</span><h3>細麺</h3><p>三種の国産小麦</p></article>
+        </div>
+
+        <div class="s-timeline reveal">
+          <p class="s-label">仕込みの流れ</p>
+          <ol>
+            <li><time>06:00</time><i></i><b>地鶏を静かに<br />火にかける</b></li>
+            <li><time>07:00</time><i></i><b>浅利の前処理と<br />下処理</b></li>
+            <li><time>08:30</time><i></i><b>昆布の旨みを<br />引き出す</b></li>
+            <li><time>10:00</time><i></i><b>出汁を合わせ<br />火入れと濾し</b></li>
+            <li><time>11:00</time><i></i><b>澄んだ一杯の<br />完成</b></li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="menu" class="s-menu">
+        <header><p class="s-label">02 / Menu</p><h2>三つの、澄。</h2><p>同じ出汁から、異なる余韻を。</p></header>
+        <div class="s-menu__track">
+          <article class="s-dish reveal">
+            <figure><img src="./assets/generated/ramen-hero.jpg" alt="澄・塩" loading="lazy" /></figure>
+            <div><span>壱</span><h3>澄・塩</h3><strong>¥1,200</strong><p>貝の余韻をまっすぐに。白醤油をわずかに忍ばせた、もっとも透明な一杯。</p><small>比内地鶏 / 浅利 / 利尻昆布 / 青柚子</small></div>
+          </article>
+          <article class="s-dish reveal">
+            <figure><img src="./assets/generated/ramen-shoyu-v2.jpg" alt="澄・醤油" loading="lazy" /></figure>
+            <div><span>弐</span><h3>澄・醤油</h3><strong>¥1,200</strong><p>木桶仕込み生揚げ醤油の香りと、鶏の厚み。輪郭は凛と、後口はやわらかく。</p><small>比内地鶏 / 三年熟成醤油 / 九条ねぎ</small></div>
+          </article>
+          <article class="s-dish reveal">
+            <figure><img src="./assets/generated/ramen-seasonal-v2.jpg" alt="季節限定・青柚子と冷やし貝出汁" loading="lazy" /></figure>
+            <div><span>参</span><h3>季節の澄</h3><strong>¥1,450</strong><p>青柚子の香りと冷たい貝出汁。盛夏だけの、涼やかで輪郭のある一杯。</p><small>7月限定 / 青柚子 / 浅利 / 茗荷</small></div>
+          </article>
+        </div>
+        <div class="s-menu__pager"><i></i><i></i><i></i><a href="#menu-side">追加の一品 <span>→</span></a></div>
+        <div id="menu-side" class="s-menu__side"><p>味玉 <b>¥180</b></p><p>特製（味玉・雲呑・焼豚増し） <b>¥420</b></p><p>炙り鶏めし <b>¥480</b></p><p>季節の小さな甘味 <b>¥320</b></p></div>
+      </section>
+
+      <section id="craft" class="s-craft">
+        <figure class="s-craft__photo rellax" data-rellax-speed="-1" data-rellax-mobile-speed="-.15"><img src="./assets/generated/ramen-craft-hands-v2.jpg" alt="具材を入れる前の空の丼へ、職人の手が澄んだスープを注ぐ工程" loading="lazy" /></figure>
+        <div class="s-craft__copy reveal"><p class="s-label">03 / Craft</p><h2>一杯の輪郭は、<br />静かな手順から。</h2><p>沸かさない。急がせない。素材の状態を見極め、澄んだ旨みだけを残す。積み重ねた手順が、一杯の余韻をつくります。</p></div>
+        <ol class="reveal"><li><span>01</span><div><b>素材を見極める</b><p>香り、張り、水分を確かめ、使う素材を選ぶ。</p></div></li><li><span>02</span><div><b>火加減を読む</b><p>沸かし過ぎず、濁りを出さない温度を保つ。</p></div></li><li><span>03</span><div><b>濾して澄ませる</b><p>雑味を取り除き、香りと旨みだけを残す。</p></div></li><li><span>04</span><div><b>一杯に整える</b><p>麺、具材、出汁、すべての温度を合わせる。</p></div></li></ol>
+        <aside class="s-craft__note"><span>今日の出汁</span><b>地鶏 62% / 貝 28% / 昆布 10%</b><i></i></aside>
+      </section>
+
+      <section id="shop" class="s-shop">
+        <header><p class="s-label">04 / Visit</p><h2>静かな路地で、<br />お待ちしています。</h2></header>
+        <figure class="s-shop__photo rellax" data-rellax-speed="-.5" data-rellax-mobile-speed="-.1"><img src="./assets/generated/ramen-storefront-v2.jpg" alt="表参道の路地にある中華そば澄の外観" loading="lazy" /><figcaption>夕暮れの暖簾 / 表参道駅から徒歩6分</figcaption></figure>
+        <div class="s-shop__info">
+          <dl><div><dt>住所</dt><dd>東京都渋谷区神宮前 4—12—8<br />表参道駅 A2出口より徒歩6分</dd></div><div><dt>営業時間</dt><dd>昼 11:00—15:00（L.O. 14:30）<br />夜 18:00—21:00（L.O. 20:30）</dd></div><div><dt>定休日</dt><dd>水曜日・第2木曜日</dd></div><div><dt>席数</dt><dd>カウンター9席 / 全席禁煙</dd></div><div><dt>お支払い</dt><dd>現金 / クレジットカード / 交通系IC</dd></div></dl>
+          <div class="s-map" aria-label="表参道駅から澄までの略地図"><i></i><i></i><i></i><span>表参道駅<br />A2出口</span><b>澄</b><small>徒歩6分</small></div>
+          <details class="s-route"><summary class="s-direction">表参道駅からの道順 <span>＋</span></summary><p>A2出口を出て、表参道を原宿方面へ。二つ目の路地を右に曲がり、石畳の先にある白い暖簾が目印です。</p><small>架空店舗のアクセス例です。</small></details>
+        </div>
+      </section>
+
+      <section id="guide" class="s-guide">
+        <p class="s-label">05 / Before your visit</p><h2>ご来店前に</h2>
+        <details open><summary>予約はできますか？<i></i></summary><p>昼夜ともにご来店順でご案内します。満席の場合は店頭の記名台をご利用ください。</p></details>
+        <details><summary>並び方を教えてください。<i></i></summary><p>店頭の記名台へお名前と人数をご記入ください。近隣住宅の前には並ばないようお願いいたします。</p></details>
+        <details><summary>お子さま連れでも利用できますか？<i></i></summary><p>お一人で一杯を召し上がれるお子さまからご案内しています。ベビーカーのお預かり場所はありません。</p></details>
+        <details><summary>アレルギー対応は可能ですか？<i></i></summary><p>鶏・豚・小麦・卵・大豆・貝類を使用します。厨房が共通のため完全な除去対応はできません。</p></details>
+      </section>
+    </main>
+
+    <footer class="s-footer"><a class="s-mark" href="#top"><b>澄</b><small>SUMI</small></a><nav><a href="#menu">お品書き</a><a href="#craft">仕込みについて</a><a href="#shop">店舗案内</a><a href="#guide">よくあるご質問</a></nav><small>© SUMI / Fictional concept website by from garage</small></footer>
+  </div>
+</body>
+</html>
